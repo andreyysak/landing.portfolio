@@ -27,7 +27,9 @@
         <span class="label label--bright">андрій сак</span>
         <span class="label">фронтенд / фулстек — 2.5+ роки</span>
         <nav class="header__nav" aria-label="Розділи">
+          <a class="link label" href="#about">Про мене</a>
           <a class="link label" href="#projects">Проєкти</a>
+          <a class="link label" href="#experience">Досвід</a>
           <a class="link label" href="#skills">Навички</a>
           <a class="link label" href="#contact">Контакти</a>
         </nav>
@@ -60,9 +62,46 @@
           </div>
         </section>
 
-        <section class="section" id="projects" aria-labelledby="projects-title">
+        <section class="section" id="about" aria-labelledby="about-title">
         <div class="section-heading">
           <span class="section-number label" aria-hidden="true">01</span>
+          <h2 class="section-title" id="about-title">Про мене</h2>
+        </div>
+          <div class="about">
+            <p class="lead lead--muted">Розробник із понад 2.5 роками комерційного досвіду, переважно у фронтенді (React, Next.js, Vue) і внутрішніх продуктах.</p>
+            <p class="lead lead--muted">Робив внутрішні застосунки, дашборди та Telegram-бота на NestJS. Паралельно з основною роботою 8 місяців працював із бекендом на FastAPI у стартапі.</p>
+            <p class="lead lead--muted">Шукаю роль, де можна поглибити бекенд-складову (Python/FastAPI) у парі з фронтендом.</p>
+          </div>
+        </section>
+
+        <section class="section" id="services" aria-labelledby="services-title">
+        <div class="section-heading">
+          <span class="section-number label" aria-hidden="true">02</span>
+          <h2 class="section-title" id="services-title">Що роблю</h2>
+        </div>
+          <ul class="services">
+            <li class="service">
+              <h3 class="service__title">Внутрішні продукти</h3>
+              <p class="text">Застосунки та дашборди для команд на React і Next.js: діагностика обладнання, аналітика підтримки.</p>
+            </li>
+            <li class="service">
+              <h3 class="service__title">Лендінги та e-commerce</h3>
+              <p class="text">Клієнтські проєкти на Vue, Nuxt, React, Next.js та Blade (Laravel).</p>
+            </li>
+            <li class="service">
+              <h3 class="service__title">CRM та SaaS</h3>
+              <p class="text">Інтерфейси для CRM і SaaS-продуктів та інтеграція з API.</p>
+            </li>
+            <li class="service">
+              <h3 class="service__title">Боти та бекенд</h3>
+              <p class="text">Telegram-боти на NestJS, бекенд на FastAPI (Python).</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <span class="section-number label" aria-hidden="true">03</span>
           <h2 class="section-title" id="projects-title">Проєкти</h2>
         </div>
           <ul class="projects">
@@ -114,9 +153,53 @@
           <p class="projects__note text">Також лендінги, e-commerce, CRM та SaaS-проєкти в Hexide Digital — назви під NDA.</p>
         </section>
 
+        <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <span class="section-number label" aria-hidden="true">04</span>
+          <h2 class="section-title" id="experience-title">Досвід</h2>
+        </div>
+          <ol class="jobs">
+            <li class="job">
+              <div class="job__head">
+                <h3 class="project-title">Hexide Digital</h3>
+                <p class="label label--bright">Software Developer</p>
+                <p class="label">жовтень 2025 — теперішній час</p>
+              </div>
+              <ul class="job__list text">
+                <li>Розробка на Vue, Nuxt, React, Next.js та Blade (Laravel) на різних проєктах.</li>
+                <li>Підтримка клієнтського проєкту на Angular: саппорт, виправлення помилок, невеликі доробки.</li>
+                <li>Лендінги, e-commerce, CRM та SaaS-проєкти (назви під NDA).</li>
+              </ul>
+            </li>
+            <li class="job">
+              <div class="job__head">
+                <h3 class="project-title">Pass2Eat</h3>
+                <p class="label label--bright">Frontend / Full Stack Developer, стартап</p>
+                <p class="label">жовтень 2025 — травень 2026, за сумісництвом</p>
+              </div>
+              <ul class="job__list text">
+                <li>Розробка клієнтської частини на React.</li>
+                <li>Робота з бекендом на FastAPI та інтеграція фронтенду з API.</li>
+              </ul>
+            </li>
+            <li class="job">
+              <div class="job__head">
+                <h3 class="project-title">X-City</h3>
+                <p class="label label--bright">Software Developer, інтернет-провайдер</p>
+                <p class="label">лютий 2024 — грудень 2025</p>
+              </div>
+              <ul class="job__list text">
+                <li>Внутрішній застосунок для діагностики та керування мережевим обладнанням (React, Next.js).</li>
+                <li>Telegram-бот на NestJS (Node.js).</li>
+                <li>Дашборд аналітики роботи технічної підтримки.</li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+
         <section class="section" id="skills" aria-labelledby="skills-title">
         <div class="section-heading">
-          <span class="section-number label" aria-hidden="true">02</span>
+          <span class="section-number label" aria-hidden="true">05</span>
           <h2 class="section-title" id="skills-title">Навички</h2>
         </div>
           <dl class="skills">
@@ -139,17 +222,34 @@
           </dl>
         </section>
 
+        <section class="section" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <span class="section-number label" aria-hidden="true">06</span>
+          <h2 class="section-title" id="education-title">Освіта</h2>
+        </div>
+          <dl class="skills">
+          <div class="skills__row">
+            <dt class="label">2023 — 2026</dt>
+            <dd class="lead">Хмельницький національний університет<br /><span class="text">Комп'ютерна інженерія</span></dd>
+          </div>
+          <div class="skills__row">
+            <dt class="label">2019 — 2023</dt>
+            <dd class="lead">Хмельницький фаховий політехнічний коледж<br /><span class="text">Комп'ютерна інженерія</span></dd>
+          </div>
+          </dl>
+        </section>
+
         <section class="section" id="contact" aria-labelledby="contact-title">
         <div class="section-heading">
-          <span class="section-number label" aria-hidden="true">03</span>
+          <span class="section-number label" aria-hidden="true">07</span>
           <h2 class="section-title" id="contact-title">Контакти</h2>
         </div>
           <p class="contact__lead lead">Маєте задачу чи вакансію? Напишіть мені.</p>
           <ul class="contact__links">
-          <li><a class="pill" href="mailto:andreyysak17@gmail.com">Email <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
-          <li><a class="pill" href="https://t.me/andreyysak">Telegram <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
-          <li><a class="pill" href="https://www.linkedin.com/in/andrii-sak-4a3839329/">LinkedIn <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
-          <li><a class="pill" href="https://github.com/andreyysak">GitHub <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pill" href="mailto:andreyysak17@gmail.com" target="_blank" rel="noopener noreferrer">Email <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pill" href="https://t.me/andreyysak" target="_blank" rel="noopener noreferrer">Telegram <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pill" href="https://www.linkedin.com/in/andrii-sak-4a3839329/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pill" href="https://github.com/andreyysak" target="_blank" rel="noopener noreferrer">GitHub <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
           </ul>
         </section>
       </main>

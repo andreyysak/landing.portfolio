@@ -1,0 +1,33 @@
+@use "../core/vars" as *;
+
+.jobs {
+  list-style: none;
+}
+
+.job {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 20px;
+  padding-block: 32px;
+  border-top: 1px solid $color-line;
+
+  &__head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+  }
+}
+
+@media (max-width: $bp-mobile) {
+  .job {
+    grid-template-columns: 1fr;
+  }
+}

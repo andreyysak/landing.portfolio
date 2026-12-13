@@ -2,11 +2,11 @@
 
 A personal portfolio landing page, built with plain HTML and SCSS and no frameworks. The goal is a fast, minimal one-page site with a dark grid background, expressive typography and subtle animations.
 
-> **Status:** content complete, not deployed yet.
+> **Status:** live at <https://andreyysak.github.io/landing.portfolio/>.
 
 ## What works now
 
-- Header with section navigation and a language switch, hero, projects, skills, contacts and footer
+- Header with section navigation and a language switch, hero, about, services, projects, experience, skills, education, contacts and footer
 - Ukrainian (`index.html`) and English (`en/index.html`) versions
 - CSS-only animations (grid beams, hero entrance), disabled for `prefers-reduced-motion`
 - Responsive layout, skip link, semantic landmarks
@@ -15,9 +15,10 @@ A personal portfolio landing page, built with plain HTML and SCSS and no framewo
 
 Both language pages are plain HTML, so a content change has to be made in both.
 
-## Planned
+## Branches
 
-- Deploy to GitHub Pages
+- `develop` — development
+- `dev` — GitHub Pages publishes from it: `git checkout dev && git merge --ff-only develop && git push`
 
 ## Tech stack
 
@@ -52,7 +53,7 @@ sass --watch styles/index.scss styles/index.css
     ├── index.scss        # entry point
     ├── index.css         # compiled output
     ├── core/             # reset, fonts, variables, typography, grid, layout, animation
-    └── section/          # header, hero, projects, skills, contact, footer
+    └── section/          # one file per section
 ```
 
 ## Author

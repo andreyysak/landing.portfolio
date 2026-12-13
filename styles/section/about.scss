@@ -1,0 +1,36 @@
+@use "../core/vars" as *;
+
+.about {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px 40px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 40px;
+}
+
+.service {
+  padding-block: 28px;
+  border-top: 1px solid $color-line;
+
+  &__title {
+    margin-bottom: 12px;
+    font-size: $fz-lg;
+    font-weight: $fw-extra;
+    line-height: 1.1;
+  }
+}
+
+@media (max-width: $bp-mobile) {
+  .about,
+  .services {
+    grid-template-columns: 1fr;
+  }
+}
+
+.services {
+  list-style: none;
+}

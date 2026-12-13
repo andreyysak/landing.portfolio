@@ -12,12 +12,13 @@
   }
 
   &__line {
+    // padding, not transform: a shifted line must wrap, not leave the screen
     &:nth-child(2) {
-      transform: translateX(4vw);
+      padding-left: 4vw;
     }
 
     &:last-child {
-      transform: translateX(8vw);
+      padding-left: 8vw;
     }
   }
 
