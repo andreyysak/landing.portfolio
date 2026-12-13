@@ -6,9 +6,9 @@ A personal portfolio landing page, built with plain HTML and SCSS and no framewo
 
 ## What works now
 
-- Header with section navigation and a language switch, hero, about, services, projects, experience, skills, education, contacts and footer
+- Header with section navigation and a language switch, hero, about, services, commercial and personal projects, experience, skills, education, contacts and footer
 - Ukrainian (`index.html`) and English (`en/index.html`) versions
-- CSS-only animations (grid beams, hero entrance), disabled for `prefers-reduced-motion`
+- CSS-only animations and hover effects (grid beams, entrance, scroll reveals, progress bar), disabled for `prefers-reduced-motion`
 - Responsive layout, skip link, semantic landmarks
 - Custom fonts (Manrope and JetBrains Mono), loaded locally
 - SCSS architecture split into `core` and `section` styles

@@ -36,6 +36,9 @@
 }
 
 .projects__note {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
   padding-top: 32px;
   border-top: 1px solid $color-line;
 }

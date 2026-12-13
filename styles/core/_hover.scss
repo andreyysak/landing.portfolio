@@ -1,0 +1,104 @@
+@use "./vars" as *;
+
+.project,
+.job,
+.service,
+.skills__row {
+  transition:
+    background-color 0.35s,
+    box-shadow 0.35s;
+}
+
+.project-title,
+.service__title,
+.job__list li,
+.skills__row dt,
+.section-number {
+  transition:
+    translate 0.35s $ease-out,
+    color 0.35s;
+}
+
+.tag,
+.pill {
+  transition:
+    translate 0.25s $ease-out,
+    border-color 0.25s,
+    background-color 0.25s,
+    color 0.25s;
+}
+
+.link {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -6px;
+    height: 1px;
+    background-color: $color-accent;
+    scale: 0 1;
+    transform-origin: left;
+    transition: scale 0.3s $ease-out;
+  }
+
+  &:focus-visible::after,
+  &[aria-current="page"]::after {
+    scale: 1 1;
+  }
+}
+
+// only for a real pointer, so nothing "sticks" after a tap
+@media (hover: hover) {
+  .link:hover::after {
+    scale: 1 1;
+  }
+
+  .project:hover,
+  .job:hover,
+  .service:hover,
+  .skills__row:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+    // widens the highlight without moving the content
+    box-shadow:
+      -16px 0 0 rgba(255, 255, 255, 0.03),
+      16px 0 0 rgba(255, 255, 255, 0.03);
+  }
+
+  .project:hover .project-title,
+  .job:hover .project-title,
+  .service:hover .service__title {
+    translate: 8px 0;
+  }
+
+  .skills__row:hover dt {
+    color: $color-accent;
+    translate: 8px 0;
+  }
+
+  .job__list li:hover {
+    color: $color-text;
+    translate: 6px 0;
+  }
+
+  .section:hover .section-number {
+    color: $color-accent;
+  }
+
+  .project:hover .tag {
+    border-color: $color-text;
+    color: $color-text;
+  }
+
+  .tag:hover {
+    translate: 0 -3px;
+  }
+
+  .pill:hover {
+    translate: 0 -3px;
+    background-color: $color-text;
+    color: $color-bg;
+  }
+}
