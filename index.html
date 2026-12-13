@@ -3,58 +3,161 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Портфоліо</title>
+    <title>Андрій Сак — фронтенд / фулстек-розробник</title>
     <meta
       name="description"
-      content="Андрій Сак — фулстек-розробник, 8 років досвіду. Швидкі та надійні вебсервіси."
+      content="Андрій Сак — фронтенд / фулстек-розробник із понад 2.5 роками досвіду: React, Next.js, Vue, FastAPI, NestJS."
     />
     <link rel="stylesheet" href="./styles/index.css" />
     <link rel="shortcut icon" href="./image/favicon.ico" type="image/x-icon" />
   </head>
   <body>
-    <div class="grid-bg">
+    <a class="skip-link label label--bright" href="#main">Перейти до вмісту</a>
+
+    <div class="grid-bg" aria-hidden="true">
       <span></span>
       <span></span>
       <span></span>
       <span></span>
       <span></span>
     </div>
-    <main class="container">
+
+    <div class="container">
       <header class="header">
         <span class="label label--bright">андрій сак</span>
-        <span class="label">фулстек-розробник — 8 років</span>
+        <span class="label">фронтенд / фулстек — 2.5+ роки</span>
+        <nav class="header__nav" aria-label="Розділи">
+          <a class="link label" href="#projects">Проєкти</a>
+          <a class="link label" href="#skills">Навички</a>
+          <a class="link label" href="#contact">Контакти</a>
+        </nav>
+        <nav class="header__lang" aria-label="Мова">
+          <a class="link label" href="./" hreflang="uk" lang="uk" aria-current="page">UA</a>
+          <a class="link label" href="./en/" hreflang="en" lang="en">EN</a>
+        </nav>
       </header>
 
-      <section class="hero">
-        <h1 class="hero__title hero-title">
-          <span class="hero__line">створюю</span>
-          <span class="hero__line">швидкі та</span>
-          <span class="hero__line">
-            надійні
-            <a href="#projects" class="pill"
-              >проєкти <span class="pill__arrow">↗</span></a
-            >
-            вебсервіси
-          </span>
-        </h1>
+      <main class="main" id="main">
+        <section class="hero">
+          <h1 class="hero__title hero-title">
+            <span class="hero__line">створюю</span>
+            <span class="hero__line">швидкі та</span>
+            <span class="hero__line">
+              надійні
+              <a href="#projects" class="pill">проєкти <span class="pill__arrow" aria-hidden="true">↗</span></a>
+              вебсервіси
+            </span>
+          </h1>
 
-        <div class="hero__bottom">
-          <p class="hero__description lead lead--muted">
-            Проєктую бекенд і фронтенд одного продукту разом: контракти API,
-            схеми даних, збірка, метрики. Працюю з навантаженням від першого
-            користувача до мільйонів подій на добу.
-          </p>
-          <div class="hero__badge">
-            <div class="hero__indicator"></div>
-            <span class="label label--bright">вільний з листопада</span>
+          <div class="hero__bottom">
+            <p class="hero__description lead lead--muted">
+              Роблю фронтенд на React, Next.js і Vue та бекенд на FastAPI й NestJS. Внутрішні продукти, дашборди та Telegram-боти — від інтерфейсу до API.
+            </p>
+            <div class="hero__badge">
+              <div class="hero__indicator" aria-hidden="true"></div>
+              <span class="label label--bright">відкритий до пропозицій</span>
+            </div>
           </div>
+        </section>
+
+        <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <span class="section-number label" aria-hidden="true">01</span>
+          <h2 class="section-title" id="projects-title">Проєкти</h2>
         </div>
-      </section>
+          <ul class="projects">
+          <li class="project">
+            <div class="project__head">
+              <h3 class="project-title">Мережева діагностика</h3>
+              <span class="label">X-City</span>
+            </div>
+            <p class="project__text text">Внутрішній застосунок для діагностики та керування мережевим обладнанням. Ним користується весь персонал компанії (100–150 осіб): він замінив таблиці, роботу через термінал і дзвінки.</p>
+            <ul class="tags">
+              <li class="tag label">React</li>
+              <li class="tag label">Next.js</li>
+            </ul>
+          </li>
+          <li class="project">
+            <div class="project__head">
+              <h3 class="project-title">Аналітика підтримки</h3>
+              <span class="label">X-City</span>
+            </div>
+            <p class="project__text text">Дашборд аналітики роботи технічної підтримки.</p>
+            <ul class="tags">
+              <li class="tag label">React</li>
+              <li class="tag label">Next.js</li>
+            </ul>
+          </li>
+          <li class="project">
+            <div class="project__head">
+              <h3 class="project-title">Telegram-бот</h3>
+              <span class="label">X-City</span>
+            </div>
+            <p class="project__text text">Бот для інтернет-провайдера.</p>
+            <ul class="tags">
+              <li class="tag label">NestJS</li>
+              <li class="tag label">Node.js</li>
+            </ul>
+          </li>
+          <li class="project">
+            <div class="project__head">
+              <h3 class="project-title">Pass2Eat</h3>
+              <span class="label">стартап</span>
+            </div>
+            <p class="project__text text">Клієнтська частина продукту, робота з бекендом та інтеграція фронтенду з API.</p>
+            <ul class="tags">
+              <li class="tag label">React</li>
+              <li class="tag label">FastAPI</li>
+            </ul>
+          </li>
+          </ul>
+          <p class="projects__note text">Також лендінги, e-commerce, CRM та SaaS-проєкти в Hexide Digital — назви під NDA.</p>
+        </section>
+
+        <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <span class="section-number label" aria-hidden="true">02</span>
+          <h2 class="section-title" id="skills-title">Навички</h2>
+        </div>
+          <dl class="skills">
+          <div class="skills__row">
+            <dt class="label">Фронтенд</dt>
+            <dd class="lead">React, Next.js, Vue, Nuxt, JavaScript, TypeScript, Blade, Angular (базово)</dd>
+          </div>
+          <div class="skills__row">
+            <dt class="label">Бекенд</dt>
+            <dd class="lead">FastAPI (Python), NestJS / Node.js, Django (базово)</dd>
+          </div>
+          <div class="skills__row">
+            <dt class="label">Інше</dt>
+            <dd class="lead">REST API, Git</dd>
+          </div>
+          <div class="skills__row">
+            <dt class="label">Мови</dt>
+            <dd class="lead">українська — рідна, англійська — B2</dd>
+          </div>
+          </dl>
+        </section>
+
+        <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <span class="section-number label" aria-hidden="true">03</span>
+          <h2 class="section-title" id="contact-title">Контакти</h2>
+        </div>
+          <p class="contact__lead lead">Маєте задачу чи вакансію? Напишіть мені.</p>
+          <ul class="contact__links">
+          <li><a class="pill" href="mailto:andreyysak17@gmail.com">Email <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pill" href="https://t.me/andreyysak">Telegram <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pill" href="https://www.linkedin.com/in/andrii-sak-4a3839329/">LinkedIn <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pill" href="https://github.com/andreyysak">GitHub <span class="pill__arrow" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </section>
+      </main>
 
       <footer class="footer">
         <span class="label">© 2026 Андрій Сак</span>
         <span class="label">Хмельницький — UTC+2</span>
       </footer>
-    </main>
+    </div>
   </body>
 </html>

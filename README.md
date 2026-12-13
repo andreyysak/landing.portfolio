@@ -2,23 +2,21 @@
 
 A personal portfolio landing page, built with plain HTML and SCSS and no frameworks. The goal is a fast, minimal one-page site with a dark grid background, expressive typography and subtle animations.
 
-> **Status: work in progress.** The header, hero and footer sections are done. The projects, skills and contact sections are planned.
+> **Status:** content complete, not deployed yet.
 
 ## What works now
 
-- Page layout with header, hero and footer sections
-- Hero headline with an inline link to the (upcoming) projects section
-- Animated grid background
+- Header with section navigation and a language switch, hero, projects, skills, contacts and footer
+- Ukrainian (`index.html`) and English (`en/index.html`) versions
+- CSS-only animations (grid beams, hero entrance), disabled for `prefers-reduced-motion`
+- Responsive layout, skip link, semantic landmarks
 - Custom fonts (Manrope and JetBrains Mono), loaded locally
-- SCSS architecture split into `core` (reset, variables, typography, grid, layout, animation) and `section` styles
+- SCSS architecture split into `core` and `section` styles
+
+Both language pages are plain HTML, so a content change has to be made in both.
 
 ## Planned
 
-- Projects section
-- Skills section
-- Contact section and links (LinkedIn, GitHub, email)
-- English version of the content
-- Responsive polish and accessibility check
 - Deploy to GitHub Pages
 
 ## Tech stack
@@ -46,14 +44,15 @@ sass --watch styles/index.scss styles/index.css
 
 ```text
 .
-├── index.html
+├── index.html            # Ukrainian
+├── en/index.html         # English
 ├── fonts/                # Manrope, JetBrains Mono
 ├── image/                # favicon
 └── styles/
     ├── index.scss        # entry point
     ├── index.css         # compiled output
     ├── core/             # reset, fonts, variables, typography, grid, layout, animation
-    └── section/          # header, hero, footer
+    └── section/          # header, hero, projects, skills, contact, footer
 ```
 
 ## Author

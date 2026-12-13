@@ -1,0 +1,56 @@
+@use "../core/vars" as *;
+
+.project {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  padding-block: 32px;
+  border-top: 1px solid $color-line;
+
+  &__head {
+    grid-column: span 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding-right: 16px;
+  }
+
+  &__text {
+    grid-column: span 2;
+  }
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.tag {
+  padding: 6px 10px;
+  border: 1px solid $color-line-strong;
+  border-radius: 999px;
+}
+
+.projects__note {
+  padding-top: 32px;
+  border-top: 1px solid $color-line;
+}
+
+@media (max-width: $bp-mobile) {
+  .project {
+    grid-template-columns: 1fr;
+
+    &__head,
+    &__text {
+      grid-column: auto;
+    }
+  }
+
+  .tags {
+    justify-content: flex-start;
+  }
+}

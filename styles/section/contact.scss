@@ -1,0 +1,11 @@
+@use "../core/vars" as *;
+
+.contact__lead {
+  margin-bottom: 32px;
+}
+
+.contact__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}

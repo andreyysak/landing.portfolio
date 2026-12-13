@@ -1,0 +1,87 @@
+@use "./vars" as *;
+
+// Only `from` keyframes: with reduced motion the page shows its final state.
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 24px;
+  }
+}
+
+// A short light segment that runs down each grid line
+@keyframes beam {
+  from {
+    translate: 0 -100%;
+  }
+
+  to {
+    translate: 0 100vh;
+  }
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.hero__line,
+.hero__bottom {
+  animation: rise 0.9s $ease-out both;
+}
+
+@for $i from 2 through 3 {
+  .hero__line:nth-child(#{$i}) {
+    animation-delay: ($i - 1) * 0.1s;
+  }
+}
+
+.hero__bottom {
+  animation-delay: 0.35s;
+}
+
+.hero__indicator {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.grid-bg span {
+  position: relative;
+  overflow-y: clip;
+
+  &:not(:first-child)::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -1px;
+    width: 1px;
+    height: 22vh;
+    background: linear-gradient(transparent, $color-line-strong);
+    translate: 0 -100%;
+    animation: beam 9s linear infinite;
+  }
+
+  &:nth-child(3)::after {
+    animation-delay: 3.5s;
+  }
+
+  &:nth-child(4)::after {
+    animation-delay: 1.5s;
+  }
+
+  &:nth-child(5)::after {
+    animation-delay: 6s;
+  }
+}
+
+@media (max-width: $bp-mobile) {
+  .grid-bg span:nth-child(3)::after,
+  .grid-bg span:nth-child(5)::after {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

@@ -30,3 +30,31 @@
     transform: translate(3px, -3px);
   }
 }
+
+.link {
+  transition: color 0.25s;
+
+  &:hover,
+  &[aria-current="page"] {
+    color: $color-text;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1;
+  padding: 10px 14px;
+  background-color: $color-bg;
+
+  &:not(:focus) {
+    transform: translateY(-200%);
+  }
+}
+
+.projects,
+.tags,
+.contact__links {
+  list-style: none;
+}

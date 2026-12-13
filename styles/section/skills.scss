@@ -1,0 +1,16 @@
+@use "../core/vars" as *;
+
+.skills__row {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  align-items: baseline;
+  gap: 12px;
+  padding-block: 24px;
+  border-top: 1px solid $color-line;
+}
+
+@media (max-width: $bp-mobile) {
+  .skills__row {
+    grid-template-columns: 1fr;
+  }
+}
